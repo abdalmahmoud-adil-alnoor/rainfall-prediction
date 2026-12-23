@@ -28,3 +28,7 @@ Educational / portfolio project. Predictions are estimates based on the data use
 ## Skills
 
 Machine Learning, Data Analysis, Predictive Modelling, Data Visualisation.
+
+## Portfolio
+
+Project page: [Rainfall Prediction by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/rainfall-prediction/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/rainfall-prediction/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
